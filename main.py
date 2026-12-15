@@ -9,7 +9,7 @@ own bright, oblivious voice -- every escalation framed as good news.
 import os
 
 TEXT = (
-    "Quick fix update: the one-line patch is now a three-day rewrite, "
+    "Quick-fix update: the one-line patch is now a three-day rewrite, "
     "but great news -- it has its own roadmap, a theme song, and "
     "absolutely no original bug left to fix."
 )
